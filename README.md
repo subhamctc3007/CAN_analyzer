@@ -58,6 +58,7 @@ CAN ANALYZER
 |   ├── parser/
 |   │   ├── __init__.py
 |   │   ├── dbc_parser.py
+|   │   ├── trc_parser.py
 |   │   └── asc_parser.py
 |   │
 |   ├── main.py
@@ -130,11 +131,12 @@ to verify the correctness of the parsers.
 - [x] Project structure
 - [x] DBC parser
 - [x] ASC parser
+- [x] TRC parser
 - [x] Data models
 
 ### Phase 2 — CAN Database
 
-- [ ] CANDatabase class
+- [x] CANDatabase class
 - [ ] Message lookup
 - [ ] Signal lookup
 - [ ] Decode raw CAN frames
