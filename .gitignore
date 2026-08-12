@@ -1,3 +1,6 @@
 .can_analyzer
 can_analyzer/__pycache__/
+can_analyzer/parser/__pycache__/
+can_analyzer/analyzer/__pycache__/
+
 can_analyzer/data/kyari_P2
